@@ -2,8 +2,8 @@ import { useEffect, useState } from "react";
 
 /**
  * A Hook to get the width and height in px of the window page
- * It's useful if want to render diferent data depends on screen size 
- * 
+ * It's useful if want to render diferent data depends on screen size
+ *
  * Example: on mobile or desktop screen
  * @returns {object}
  */

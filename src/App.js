@@ -1,10 +1,12 @@
 import "./App.css";
-import WindowSize from "./hooks/useWindowSize/window-size.component";
+import WindowSizeComponent from "./components/windows-size/window-size.component";
+// import Geolocation from "./components/geolocation/geolocation.component";
 
 function App() {
   return (
     <div className="App">
-      <WindowSize />
+      <WindowSizeComponent />
+      {/* <Geolocation /> */}
     </div>
   );
 }

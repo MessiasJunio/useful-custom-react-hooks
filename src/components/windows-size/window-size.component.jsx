@@ -1,8 +1,8 @@
-import useWindowSize from "./useWindowSize";
+import useWindowSize from "../../hooks/useWindowSize/useWindowSize";
 
-export default function WindowSize() {
+const WindowSize = () => {
   const { width, height } = useWindowSize();
-
+  
   return (
     <>
       <div>
@@ -12,4 +12,6 @@ export default function WindowSize() {
       {width >= 768 && <span>This is a desktop device</span>}
     </>
   );
-}
+};
+
+export default WindowSize;
