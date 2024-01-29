@@ -1,5 +1,11 @@
 import { useEffect, useState } from "react";
 
+/**
+ * A Hook to get the the current geolocation
+ * It's useful if want to check the customer current location
+ *
+ * @returns {object}
+ */
 const useGeolocation = (options) => {
   const [loading, setLoading] = useState(true);
   const [error, setError] = useState();
